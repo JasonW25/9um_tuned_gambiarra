@@ -1,0 +1,6 @@
+torch>=2.3
+numpy
+scipy
+zarr>=2.16
+safetensors
+requests
